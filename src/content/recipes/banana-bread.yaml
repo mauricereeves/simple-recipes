@@ -1,0 +1,53 @@
+title: Moist Banana Bread
+tags:
+  - breakfast
+  - bread
+  - baking
+author: Emma Kitchen
+createdDate: '2024-01-10'
+ingredients:
+  - name: all-purpose flour
+    amount: 1.75
+    unit: cups
+  - name: baking soda
+    amount: 1
+    unit: tsp
+  - name: salt
+    amount: 0.5
+    unit: tsp
+  - name: butter
+    amount: 0.5
+    unit: cup
+    notes: melted
+  - name: brown sugar
+    amount: 0.75
+    unit: cup
+    notes: packed
+  - name: egg
+    amount: 1
+    unit: whole
+    notes: beaten
+  - name: vanilla extract
+    amount: 1
+    unit: tsp
+  - name: ripe bananas
+    amount: 3
+    unit: whole
+    notes: mashed
+prepInstructions:
+  - Preheat oven to 350°F (175°C).
+  - Grease a 4x8 inch loaf pan.
+  - In a large bowl, combine flour, baking soda, and salt.
+  - Mash bananas in a separate bowl until smooth.
+cookingInstructions:
+  - In another bowl, mix melted butter and brown sugar.
+  - Stir in beaten egg and vanilla extract.
+  - Add mashed bananas and mix well.
+  - Pour the wet ingredients into the flour mixture and stir until just combined.
+  - Pour batter into prepared loaf pan.
+  - Bake for 60-65 minutes or until a toothpick inserted in center comes out clean.
+  - Cool in pan for 10 minutes before turning out onto a wire rack.
+additionalNotes: The riper the bananas, the more flavorful your bread will be. Look for bananas with brown spots.
+prepTimeMinutes: 15
+cookTimeMinutes: 65
+servings: 8

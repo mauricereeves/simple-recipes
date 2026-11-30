@@ -1,0 +1,56 @@
+title: Simple Pasta Marinara
+tags:
+  - dinner
+  - pasta
+  - vegetarian
+  - quick
+author: Marco Romano
+createdDate: '2024-01-20'
+ingredients:
+  - name: pasta
+    amount: 1
+    unit: lb
+    notes: spaghetti or penne
+  - name: olive oil
+    amount: 3
+    unit: tbsp
+  - name: garlic
+    amount: 4
+    unit: cloves
+    notes: minced
+  - name: crushed tomatoes
+    amount: 28
+    unit: oz
+    notes: canned
+  - name: salt
+    amount: 1
+    unit: tsp
+  - name: black pepper
+    amount: 0.5
+    unit: tsp
+  - name: dried basil
+    amount: 1
+    unit: tsp
+  - name: dried oregano
+    amount: 1
+    unit: tsp
+  - name: parmesan cheese
+    amount: 0.5
+    unit: cup
+    notes: grated, for serving
+prepInstructions:
+  - Bring a large pot of salted water to boil for pasta.
+  - Mince garlic cloves.
+  - Grate parmesan cheese if not pre-grated.
+cookingInstructions:
+  - Cook pasta according to package directions until al dente. Reserve 1 cup pasta water before draining.
+  - Meanwhile, heat olive oil in a large skillet over medium heat.
+  - Add minced garlic and cook for 30 seconds until fragrant.
+  - Add crushed tomatoes, salt, pepper, basil, and oregano. Simmer for 10-15 minutes.
+  - Add drained pasta to the sauce and toss to combine.
+  - Add pasta water a little at a time if needed to achieve desired consistency.
+  - Serve immediately with grated parmesan cheese.
+additionalNotes: Fresh basil leaves make an excellent garnish. Add them just before serving.
+prepTimeMinutes: 10
+cookTimeMinutes: 20
+servings: 4

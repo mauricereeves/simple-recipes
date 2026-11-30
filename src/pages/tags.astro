@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { getTagsWithCounts } from '../data/recipes';
 
-const tagsWithCounts = getTagsWithCounts();
+const tagsWithCounts = await getTagsWithCounts();
 ---
 
 <Layout title="All Recipe Tags - Simple Recipes" description="Browse all recipe categories and tags on Simple Recipes">

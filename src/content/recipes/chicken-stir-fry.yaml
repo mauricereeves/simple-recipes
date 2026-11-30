@@ -1,0 +1,68 @@
+title: Quick Chicken Stir Fry
+tags:
+  - dinner
+  - chicken
+  - healthy
+  - quick
+author: Chef Alex
+createdDate: '2024-01-25'
+lastUpdatedDate: '2024-01-30'
+ingredients:
+  - name: chicken breast
+    amount: 1
+    unit: lb
+    notes: cut into strips
+  - name: vegetable oil
+    amount: 2
+    unit: tbsp
+  - name: bell peppers
+    amount: 2
+    unit: whole
+    notes: sliced
+  - name: broccoli florets
+    amount: 2
+    unit: cups
+  - name: carrots
+    amount: 2
+    unit: whole
+    notes: sliced thin
+  - name: garlic
+    amount: 3
+    unit: cloves
+    notes: minced
+  - name: ginger
+    amount: 1
+    unit: tbsp
+    notes: fresh, minced
+  - name: soy sauce
+    amount: 3
+    unit: tbsp
+  - name: oyster sauce
+    amount: 2
+    unit: tbsp
+  - name: cornstarch
+    amount: 1
+    unit: tsp
+  - name: sesame oil
+    amount: 1
+    unit: tsp
+prepInstructions:
+  - Cut chicken into thin strips.
+  - Slice bell peppers and carrots.
+  - Cut broccoli into bite-sized florets.
+  - Mince garlic and ginger.
+  - Mix soy sauce, oyster sauce, cornstarch, and sesame oil in a small bowl.
+cookingInstructions:
+  - Heat 1 tablespoon oil in a large wok or skillet over high heat.
+  - Add chicken and stir-fry for 3-4 minutes until cooked through. Remove and set aside.
+  - Add remaining oil to the pan.
+  - Add carrots and broccoli, stir-fry for 2 minutes.
+  - Add bell peppers, garlic, and ginger. Stir-fry for another 2 minutes.
+  - Return chicken to the pan.
+  - Pour sauce over everything and toss to coat.
+  - Cook for 1-2 minutes until sauce thickens.
+  - Serve immediately over rice.
+additionalNotes: Serve over steamed rice or noodles. Feel free to substitute vegetables based on what you have available.
+prepTimeMinutes: 20
+cookTimeMinutes: 10
+servings: 4
