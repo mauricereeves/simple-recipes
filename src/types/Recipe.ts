@@ -21,20 +21,26 @@ export interface Ingredient {
   notes?: string;
 }
 
-export type MeasurementUnit = 
-  | 'cup' | 'cups'
-  | 'tbsp' | 'tsp'
-  | 'oz' | 'lb'
-  | 'g' | 'kg'
-  | 'ml' | 'l'
-  | 'piece' | 'pieces'
-  | 'clove' | 'cloves'
-  | 'inch' | 'inches'
-  | 'cm'
-  | 'pinch' | 'dash'
-  | 'whole' | 'bunch'
-  | 'bag' | 'bags'
-  | 'tube' | 'tubes';
+// Single source of truth for units: used by the TypeScript type, the
+// content schema (src/content.config.ts) and the CMS unit dropdown.
+export const MEASUREMENT_UNITS = [
+  'cup', 'cups',
+  'tbsp', 'tsp',
+  'oz', 'lb',
+  'g', 'kg',
+  'ml', 'l',
+  'piece', 'pieces',
+  'clove', 'cloves',
+  'stalk', 'stalks',
+  'inch', 'inches',
+  'cm',
+  'pinch', 'dash',
+  'whole', 'bunch',
+  'bag', 'bags',
+  'tube', 'tubes',
+] as const;
+
+export type MeasurementUnit = (typeof MEASUREMENT_UNITS)[number];
 
 export type UnitSystem = 'metric' | 'imperial';
 export type TemperatureUnit = 'celsius' | 'fahrenheit';

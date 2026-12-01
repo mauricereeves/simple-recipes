@@ -13,12 +13,14 @@ Simple Recipes is an accessibility-first recipe website built with Astro, TypeSc
 | `npm run dev` | Start development server at `localhost:4321` |
 | `npm run build` | Build production site to `./dist/` |
 | `npm run preview` | Preview production build locally |
+| `npm run check:content` | Validate all recipes against the Keystatic schema |
 
 ## Architecture
 
 ### Core Data Structure
 - **Recipe Interface**: Located in `src/types/Recipe.ts` with required fields including author, creation/update dates, and ingredient specifications
-- **Recipe Data**: Static recipe data in `src/data/recipes.ts` with helper functions for filtering by tags/authors
+- **Recipe Data**: One YAML file per recipe in `src/content/recipes/` (an Astro content collection, schema in `src/content.config.ts`). `src/data/recipes.ts` holds async helpers (`getRecipes`, `getRecipesByTag`, etc.) that load the collection
+- **CMS**: Keystatic (`keystatic.config.ts`) provides an editor at `/keystatic`; see `KEYSTATIC.md`
 - **Measurement System**: Dual metric/imperial support with conversion utilities in `src/utils/measurements.ts`
 
 ### Component Architecture
@@ -37,13 +39,14 @@ Simple Recipes is an accessibility-first recipe website built with Astro, TypeSc
 - **Measurement Conversion**: Real-time switching between metric/imperial units with fraction formatting
 - **Filtering**: Combined category and author filtering with screen reader announcements
 - **TypeScript**: Strict typing for all recipe data and component props
-- **Static Generation**: All pages pre-built for optimal performance
+- **Static Generation**: All site pages pre-built for optimal performance; the Netlify adapter exists only so the Keystatic editor routes can run on demand
 
 ### Data Management
-Recipe data is managed statically in TypeScript files. To add new recipes:
-1. Add recipe object to `recipes` array in `src/data/recipes.ts`
-2. Ensure all required Recipe interface fields are populated
-3. Recipe pages auto-generate via dynamic routing
+Recipes are YAML files in `src/content/recipes/`, normally edited through Keystatic at `/keystatic` (local in dev, commits to GitHub in production). To add a recipe:
+1. Create it in Keystatic, or add `src/content/recipes/<slug>.yaml` by hand (file name = URL slug)
+2. Recipe pages auto-generate via dynamic routing; `npm run build` validates every file
+
+When adding a recipe field, update `src/types/Recipe.ts`, `src/content.config.ts` and `keystatic.config.ts` together.
 
 ### Styling Approach
 Uses Tailwind CSS v4 with focus on:

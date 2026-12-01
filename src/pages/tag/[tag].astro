@@ -4,7 +4,7 @@ import RecipeCard from '../../components/RecipeCard.astro';
 import { getAllTags, getRecipesByTag } from '../../data/recipes';
 
 export async function getStaticPaths() {
-  const allTags = getAllTags();
+  const allTags = await getAllTags();
   
   return allTags.map((tag) => ({
     params: { tag },
@@ -12,7 +12,7 @@ export async function getStaticPaths() {
 }
 
 const { tag } = Astro.params;
-const recipes = getRecipesByTag(tag as string);
+const recipes = await getRecipesByTag(tag as string);
 const tagDisplayName = tag?.charAt(0).toUpperCase() + tag?.slice(1);
 
 if (!tag || recipes.length === 0) {
