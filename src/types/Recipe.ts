@@ -31,6 +31,7 @@ export const MEASUREMENT_UNITS = [
   'ml', 'l',
   'piece', 'pieces',
   'clove', 'cloves',
+  'stalk', 'stalks',
   'inch', 'inches',
   'cm',
   'pinch', 'dash',
